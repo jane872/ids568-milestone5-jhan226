@@ -1,0 +1,106 @@
+{
+  "cold": [
+    {
+      "latency": 6.186084032058716,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 6.185632944107056,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 6.185799837112427,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 6.186105251312256,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 6.1856608390808105,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 7.716444969177246,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 6.186181306838989,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 6.185776233673096,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 7.716516971588135,
+      "cached": false,
+      "success": true
+    },
+    {
+      "latency": 6.186269998550415,
+      "cached": false,
+      "success": true
+    }
+  ],
+  "warm": [
+    {
+      "latency": 0.004774808883666992,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.005488157272338867,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.004235029220581055,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.004503965377807617,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.004333019256591797,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.0035371780395507812,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.005087375640869141,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.004812717437744141,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.00492405891418457,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.005166053771972656,
+      "cached": true,
+      "success": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "single": [
+    {
+      "latency": 0.9113280773162842,
+      "cached": false,
+      "success": true
+    }
+  ],
+  "batch": [
+    {
+      "latency": 0.008380889892578125,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.004996061325073242,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.00812387466430664,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.008872032165527344,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.007309913635253906,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.009479045867919922,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.008549690246582031,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.006970882415771484,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.009174108505249023,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.008130073547363281,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.006553173065185547,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.008819103240966797,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.007257699966430664,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.008252859115600586,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.008520126342773438,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.006963014602661133,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.009113073348999023,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.005671977996826172,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.00658106803894043,
+      "cached": true,
+      "success": true
+    },
+    {
+      "latency": 0.008751153945922852,
+      "cached": true,
+      "success": true
+    }
+  ]
+}
