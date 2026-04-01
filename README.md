@@ -34,7 +34,7 @@ pip install -r requirements.txt
 ## Quick Start
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/jane872/UIC/tree/main/UIC-ids568-milestone5
-cd UIC-ids568-milestone5
+git clone https://github.com/jane872/ids568-milestone5-jhan226/
+cd ids568-milestone5-jhan226
 
 
